@@ -1,0 +1,10 @@
+source("analysis.R")
+s <- dget("summary.R")
+z <- estimate(s)
+stopifnot(s$unique_draws==283, s$shared==47, s$conflicts==1, s$largest_gap==24)
+stopifnot(abs(z$mean[1]-157.725)<1e-7, abs(z$mean[2]-46784/300)<1e-7)
+stopifnot(abs(z$se[1]-1.418)<.001, all(z$lower<z$mean), all(z$mean<z$upper))
+s$draw_vars[] <- 100
+a <- estimate(s)
+stopifnot(abs(a$se[2]-sqrt(100*(1-75/2200)/300))<1e-8, abs(a$df[2]-296)<1e-8)
+cat("Design, duplicates, scale and interval checks passed.\n")

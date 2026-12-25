@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="448" viewBox="0 0 920 448" role="img">
+<title>How long is a numbered episode?</title>
+<rect width="920" height="448" rx="15" fill="#f2f7f8"/>
+<text x="36.0" y="48.0" fill="#17374b" font-family="Arial,sans-serif" font-size="28" text-anchor="start" font-weight="700">How long is a numbered episode?</text>
+<text x="36.0" y="80.0" fill="#486174" font-family="Arial,sans-serif" font-size="18" text-anchor="start" font-weight="400">Mean minutes with approximate 95% intervals for two sampling designs</text>
+<line x1="235.00" y1="117.00" x2="235.00" y2="346.00" stroke="#cbd9df" stroke-width="1.0"/>
+<text x="235.0" y="375.0" fill="#486174" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" font-weight="400">148</text>
+<line x1="379.00" y1="117.00" x2="379.00" y2="346.00" stroke="#cbd9df" stroke-width="1.0"/>
+<text x="379.0" y="375.0" fill="#486174" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" font-weight="400">152</text>
+<line x1="523.00" y1="117.00" x2="523.00" y2="346.00" stroke="#cbd9df" stroke-width="1.0"/>
+<text x="523.0" y="375.0" fill="#486174" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" font-weight="400">156</text>
+<line x1="667.00" y1="117.00" x2="667.00" y2="346.00" stroke="#cbd9df" stroke-width="1.0"/>
+<text x="667.0" y="375.0" fill="#486174" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" font-weight="400">160</text>
+<line x1="811.00" y1="117.00" x2="811.00" y2="346.00" stroke="#cbd9df" stroke-width="1.0"/>
+<text x="811.0" y="375.0" fill="#486174" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" font-weight="400">164</text>
+<text x="35.0" y="180.0" fill="#17374b" font-family="Arial,sans-serif" font-size="20" text-anchor="start" font-weight="700">Systematic</text>
+<line x1="481.83" y1="174.00" x2="688.37" y2="174.00" stroke="#006e68" stroke-width="4.0"/>
+<line x1="481.83" y1="164.00" x2="481.83" y2="184.00" stroke="#006e68" stroke-width="3.0"/>
+<line x1="688.37" y1="164.00" x2="688.37" y2="184.00" stroke="#006e68" stroke-width="3.0"/>
+<circle cx="585.10" cy="174.00" r="10" fill="#006e68" stroke="white" stroke-width="2"/>
+<text x="585.1" y="152.0" fill="#006e68" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="700">157.72</text>
+<text x="35.0" y="296.0" fill="#17374b" font-family="Arial,sans-serif" font-size="20" text-anchor="start" font-weight="700">Four draws</text>
+<line x1="386.61" y1="290.00" x2="655.55" y2="290.00" stroke="#ae471c" stroke-width="4.0"/>
+<line x1="386.61" y1="280.00" x2="386.61" y2="300.00" stroke="#ae471c" stroke-width="3.0"/>
+<line x1="655.55" y1="280.00" x2="655.55" y2="300.00" stroke="#ae471c" stroke-width="3.0"/>
+<circle cx="521.08" cy="290.00" r="10" fill="#ae471c" stroke="white" stroke-width="2"/>
+<text x="521.1" y="268.0" fill="#ae471c" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="700">155.95</text>
+<text x="36.0" y="425.0" fill="#486174" font-family="Arial,sans-serif" font-size="16" text-anchor="start" font-weight="400">40 systematic starts of 10 episodes each and four separate draws of 75. Some episodes recur.</text>
+</svg>
